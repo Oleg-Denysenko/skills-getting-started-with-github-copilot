@@ -74,6 +74,85 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participants-section {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #ddd;
+}
+
+.participants-section h5 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #1a237e;
+  font-size: 15px;
+}
+
+.participants-section h5 span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 12px;
+  background-color: #e8eaf6;
+  color: #1a237e;
+  font-size: 12px;
+}
+
+.participants-list {
+  max-height: 180px;
+  overflow-y: auto;
+  padding: 8px;
+  border-radius: 6px;
+  background-color: #fff;
+  list-style: none;
+}
+
+.participants-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 0;
+  color: #444;
+}
+
+.participant-email {
+  overflow-wrap: anywhere;
+}
+
+.participant-delete {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 5px;
+  border-radius: 4px;
+  background: transparent;
+  color: #c62828;
+}
+
+.participant-delete:hover {
+  background-color: #ffebee;
+}
+
+.participant-delete svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.participants-list .participants-empty {
+  list-style: none;
+  color: #777;
+  font-style: italic;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
@@ -109,9 +188,15 @@ button:hover {
 }
 
 .message {
-  margin-top: 20px;
+  width: calc(100% - 12px);
+  margin: 16px 0 0 12px;
   padding: 10px;
   border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+
+#signup-form > button {
+  display: block;
 }
 
 .success {
